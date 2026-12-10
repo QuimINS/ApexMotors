@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulari per reservar, comprar o provar una moto a Apex Motors.">
+    <meta name="author" content="Quim">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Apex Motors · Formulari</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/formulari.css">
+</head>
+<body>
+    <div class="contenidor">
+        <div class="borde">
+            <h1 id="titol">FORMULARI</h1>
+            <p class="subtitol" id="model"></p>
+
+            <form id="formulari" novalidate>
+                <div class="fila">
+                    <div class="camp">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom">
+                    </div>
+                    <div class="camp">
+                        <label for="cognoms">Cognoms</label>
+                        <input type="text" id="cognoms">
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="camp">
+                        <label for="dni">DNI / NIE</label>
+                        <input type="text" id="dni" maxlength="9">
+                    </div>
+                    <div class="camp">
+                        <label for="telefon">Telèfon</label>
+                        <input type="tel" id="telefon" maxlength="9">
+                    </div>
+                </div>
+
+                <label for="correu">Correu electrònic</label>
+                <input type="email" id="correu">
+
+                <div id="campData" class="amagat">
+                    <label for="data">Data preferida (només Prova)</label>
+                    <input type="date" id="data">
+                </div>
+
+                <div class="consentiment">
+                    <input type="checkbox" id="consentiment">
+                    <label for="consentiment">He llegit i accepto la <a href="privacitat.html" target="_blank" rel="noopener">política de privadesa</a> i consento el tractament de les meves dades per atendre aquesta sol·licitud.</label>
+                </div>
+
+                <p id="missatge"></p>
+
+                <div class="botons">
+                    <button class="boto boto-accent" id="confirma" type="submit">Confirma</button>
+                    <button class="boto boto-camps" id="cancela" type="button">Cancel·la</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="js/sessio.js"></script>
+    <script src="js/motos.js"></script>
+    <script src="js/formulari.js"></script>
+</body>
+</html>

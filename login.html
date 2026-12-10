@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inicia sessió a Apex Motors o continua com a visitant.">
+    <meta name="author" content="Quim">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Apex Motors · Login</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <div class="contenidor">
+        <div class="borde">
+            <h1>BENVINGUT</h1>
+            <p class="subtitol">Inicia sessió o continua com a visitant</p>
+            <form id="login">
+                <label for="usuari">Usuari</label>
+                <input type="text" id="usuari" required>
+                <label for="contrasenya">Contrasenya</label>
+                <input type="password" id="contrasenya" required>
+                <div class="botons">
+                    <button class="boto boto-accent" id="entrar" type="submit">Entrar</button>
+                    <button class="boto boto-camps" id="omet" type="button">Omet</button>
+                </div>
+                <p id="error"></p>
+            </form> 
+        </div>
+    </div>
+    <script src="js/login.js"></script>
+</body>
+</html>

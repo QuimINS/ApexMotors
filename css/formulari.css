@@ -1,0 +1,103 @@
+.contenidor {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.borde {
+    background-color: var(--superficie);
+    padding: 1.5rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    width: 100%;
+    max-width: 520px;
+}
+
+.borde h1 {
+    font-weight: 400;
+    font-size: 1.6rem;
+}
+
+.subtitol {
+    margin-top: 0.25rem;
+    font-size: 0.85rem;
+    color: var(--text);
+}
+
+form {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.fila {
+    display: flex;
+    gap: 1rem;
+}
+
+.camp {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+label {
+    font-size: 0.75rem;
+    margin-bottom: 0.25rem;
+}
+
+input {
+    background-color: var(--camps);
+    border: 1px solid var(--camps);
+    border-radius: 6px;
+    height: 2rem;
+    margin-bottom: 1rem;
+    padding: 0 0.5rem;
+    color: inherit;
+    width: 100%;
+}
+
+input.invalid {
+    border-color: var(--error);
+}
+
+.amagat {
+    display: none;
+}
+
+#campData {
+    display: flex;
+    flex-direction: column;
+}
+
+#campData.amagat {
+    display: none;
+}
+
+#missatge {
+    font-size: 0.8rem;
+    min-height: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+#missatge.error {
+    color: var(--error);
+}
+
+#missatge.exit {
+    color: var(--exit);
+}
+
+button.boto {
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .fila {
+        flex-direction: column;
+        gap: 0;
+    }
+}

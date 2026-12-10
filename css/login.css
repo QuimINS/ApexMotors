@@ -1,0 +1,45 @@
+.contenidor {
+    padding: 1rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.borde {
+    background-color: var(--superficie);
+    padding: 1.5rem 1rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    width: 100%;
+    max-width: 380px;
+    box-sizing: border-box;    
+}
+
+.borde h1 {
+    margin: 0;
+    font-weight: 400;
+}
+
+.subtitol {
+    margin: 0.25rem 0 0;
+    font-size: 0.85rem;
+    color: var(--text);    
+}
+
+form {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    background-color: var(--camps);
+    border: 1px solid var(--camps);
+    border-radius: 6px;
+    height: 2rem;
+    margin-bottom: 1rem;
+    padding: 0 0.5rem;
+    color: inherit;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panell d'administració d'Apex Motors: stock per model, reserves i historial web.">
+    <meta name="author" content="Quim">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Apex Motors · Comandes</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/pagines.css">
+    <link rel="stylesheet" href="css/comandes.css">
+</head>
+<body>
+    <header>
+        <nav class="capçalera">
+            <a href="inici.html" class="logo">APEX MOTORS</a>
+
+            <ul class="menu">
+                <li><a href="inici.html">Inici</a></li>
+                <li><a href="contacte.html">Contacta'ns</a></li>
+                <li><a href="cataleg.html">Catàleg</a></li>
+                <li><a href="sobre-nosaltres.html">Sobre nosaltres</a></li>
+                <li><a href="prova.html">Prova la moto</a></li>
+            </ul>
+
+            <a href="login.html" class="sortir">Surt (admin)</a>
+        </nav>
+    </header>
+    <main class="pagina">
+        <h1>COMANDES · ESTAT DEL CONCESSIONARI</h1>
+
+        <div class="resum">
+            <div class="kpi"><strong id="kStock">0</strong><span>Motos en stock</span></div>
+            <div class="kpi"><strong id="kReserves">0</strong><span>Reservades</span></div>
+            <div class="kpi"><strong id="kVendes">0</strong><span>Vendudes (web)</span></div>
+            <div class="kpi"><strong id="kProves">0</strong><span>Proves sol·licitades</span></div>
+        </div>
+
+        <h2>STOCK PER MODEL</h2>
+        <div class="taula-marc">
+            <table>
+                <thead><tr><th>Model</th><th>Stock</th><th>Reservades</th><th>Vendudes</th><th>Nova comanda</th></tr></thead>
+                <tbody id="taulaStock"></tbody>
+            </table>
+        </div>
+
+        <h3>MOTOS RESERVADES</h3>
+        <div class="taula-marc">
+            <table>
+                <thead><tr><th>#</th><th>Model</th><th>Client</th><th>Contacte</th><th>Acció</th></tr></thead>
+                <tbody id="taulaReserves"></tbody>
+            </table>
+        </div>
+
+        <h3>HISTORIAL WEB</h3>
+        <div class="taula-marc">
+            <table>
+                <thead><tr><th>Hora</th><th>Tipus</th><th>Model</th><th>Client</th></tr></thead>
+                <tbody id="taulaHistorial"></tbody>
+            </table>
+        </div>
+
+        <button class="boto boto-contorn reinicia" id="reinicia" type="button">Reinicia les dades</button>
+    </main>
+    <footer class="peu">
+        <div class="peu-columnes">
+            <div>
+                <strong class="peu-titol">Apex Motors</strong>
+                <p>Camí Sant Jeroni 41<br>
+                <a href="tel:+34621270503">621 270 503</a><br>
+                <a href="mailto:quimalguero2@gmail.com">quimalguero2@gmail.com</a></p>
+            </div>
+            <div>
+                <strong class="peu-titol">Navegació</strong>
+                <ul>
+                    <li><a href="inici.html">Inici</a></li>
+                    <li><a href="cataleg.html">Catàleg</a></li>
+                    <li><a href="sobre-nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contacte.html">Contacta'ns</a></li>
+                </ul>
+            </div>
+            <div>
+                <strong class="peu-titol">Enllaços d'interès</strong>
+                <ul>
+                    <li><a href="https://www.dgt.es" target="_blank" rel="noopener">DGT</a></li>
+                    <li><a href="https://www.openstreetmap.org/search?query=Cam%C3%AD%20Sant%20Jeroni%2041" target="_blank" rel="noopener">Com arribar-hi</a></li>
+                    <li><a href="privacitat.html">Política de privadesa</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="peu-copy">&copy; 2026 Apex Motors</p>
+    </footer>
+    <script src="js/sessio.js"></script>
+    <script src="js/motos.js"></script>
+    <script src="js/comandes.js"></script>
+</body>
+</html>

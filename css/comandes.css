@@ -1,0 +1,88 @@
+.resum {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.kpi {
+    background-color: var(--superficie);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 1rem;
+    padding: 1rem 1.2rem;
+}
+
+.kpi strong {
+    display: block;
+    font-family: var(--font-titols);
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--accent);
+}
+
+.kpi span {
+    font-size: 0.8rem;
+}
+
+.pagina h2 {
+    font-weight: 400;
+    font-size: 1.1rem;
+    margin: 1.5rem 0 0.6rem;
+}
+
+.taula-marc {
+    overflow-x: auto;
+    background-color: var(--superficie);
+    border-radius: 0.8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+th, td {
+    text-align: left;
+    padding: 0.6rem 0.9rem;
+}
+
+th {
+    background-color: var(--camps);
+    font-weight: 500;
+}
+
+tbody tr + tr td {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+td.buit {
+    color: var(--nav);
+}
+
+td .boto {
+    flex: none;
+    padding: 0.25rem 0.7rem;
+    cursor: pointer;
+}
+
+.qty {
+    width: 3.5rem;
+    height: 1.8rem;
+    margin-right: 0.5rem;
+    background-color: var(--camps);
+    border: 1px solid var(--camps);
+    border-radius: 6px;
+    padding: 0 0.4rem;
+    color: inherit;
+}
+
+.reinicia {
+    flex: none;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    .resum { grid-template-columns: 1fr 1fr; }
+}

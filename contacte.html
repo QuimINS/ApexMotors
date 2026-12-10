@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta amb Apex Motors: envia'ns un missatge o troba el concessionari al Camí Sant Jeroni 41.">
+    <meta name="author" content="Quim">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ca_ES">
+    <meta property="og:site_name" content="Apex Motors">
+    <meta property="og:title" content="Apex Motors · Contacta'ns">
+    <meta property="og:description" content="Contacta amb Apex Motors: envia'ns un missatge o troba el concessionari al Camí Sant Jeroni 41.">
+    <title>Apex Motors · Contacta'ns</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/pagines.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MotorcycleDealer",
+        "name": "Apex Motors",
+        "telephone": "+34621270503",
+        "email": "quimalguero2@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Camí Sant Jeroni 41",
+            "addressCountry": "ES"
+        }
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <nav class="capçalera">
+            <a href="inici.html" class="logo">APEX MOTORS</a>
+
+            <ul class="menu">
+                <li><a href="inici.html">Inici</a></li>
+                <li><a href="contacte.html" class="actiu">Contacta'ns</a></li>
+                <li><a href="cataleg.html">Catàleg</a></li>
+                <li><a href="sobre-nosaltres.html">Sobre nosaltres</a></li>
+                <li><a href="prova.html">Prova la moto</a></li>
+            </ul>
+
+            <a href="login.html" class="sortir">Surt (admin)</a>
+        </nav>
+    </header>
+    <main class="pagina">
+        <h1>CONTACTA'NS</h1>
+        <div class="dues">
+            <form class="caixa" id="contacte" novalidate>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom">
+                <label for="correu">Correu electrònic</label>
+                <input type="email" id="correu">
+                <label for="text">Missatge</label>
+                <textarea id="text"></textarea>
+                <div class="consentiment">
+                    <input type="checkbox" id="consentiment">
+                    <label for="consentiment">He llegit i accepto la <a href="privacitat.html" target="_blank" rel="noopener">política de privadesa</a> i consento el tractament de les meves dades per atendre aquesta sol·licitud.</label>
+                </div>
+                <p id="missatge"></p>
+                <button class="boto boto-accent" type="submit">Envia</button>
+            </form>
+            <div>
+                <a class="mapa" href="https://www.openstreetmap.org/search?query=Cam%C3%AD%20Sant%20Jeroni%2041" target="_blank" rel="noopener">MAPA · obre'l al navegador</a>
+                <p class="adreca">Camí Sant Jeroni 41<br>621 270 503 · quimalguero2@gmail.com</p>
+            </div>
+        </div>
+    </main>
+    <footer class="peu">
+        <div class="peu-columnes">
+            <div>
+                <strong class="peu-titol">Apex Motors</strong>
+                <p>Camí Sant Jeroni 41<br>
+                <a href="tel:+34621270503">621 270 503</a><br>
+                <a href="mailto:quimalguero2@gmail.com">quimalguero2@gmail.com</a></p>
+            </div>
+            <div>
+                <strong class="peu-titol">Navegació</strong>
+                <ul>
+                    <li><a href="inici.html">Inici</a></li>
+                    <li><a href="cataleg.html">Catàleg</a></li>
+                    <li><a href="sobre-nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contacte.html">Contacta'ns</a></li>
+                </ul>
+            </div>
+            <div>
+                <strong class="peu-titol">Enllaços d'interès</strong>
+                <ul>
+                    <li><a href="https://www.dgt.es" target="_blank" rel="noopener">DGT</a></li>
+                    <li><a href="https://www.openstreetmap.org/search?query=Cam%C3%AD%20Sant%20Jeroni%2041" target="_blank" rel="noopener">Com arribar-hi</a></li>
+                    <li><a href="privacitat.html">Política de privadesa</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="peu-copy">&copy; 2026 Apex Motors</p>
+    </footer>
+    <script src="js/sessio.js"></script>
+    <script src="js/contacte.js"></script>
+</body>
+</html>

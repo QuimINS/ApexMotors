@@ -1,0 +1,144 @@
+.pagina {
+    padding: 0 1.5rem 2rem;
+}
+
+.pagina h1 {
+    font-weight: 400;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.pagina .sub {
+    font-size: 0.85rem;
+    margin: -0.5rem 0 1rem;
+}
+
+.caixa {
+    background-color: var(--superficie);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 1rem;
+    padding: 1.25rem;
+}
+
+.caixa.estreta {
+    max-width: 420px;
+}
+
+.caixa label {
+    display: block;
+    font-size: 0.75rem;
+    margin-bottom: 0.25rem;
+}
+
+.caixa input,
+.caixa select,
+.caixa textarea {
+    width: 100%;
+    background-color: var(--camps);
+    border: 1px solid var(--camps);
+    border-radius: 6px;
+    padding: 0.4rem 0.5rem;
+    margin-bottom: 1rem;
+    color: inherit;
+}
+
+.caixa input,
+.caixa select {
+    height: 2rem;
+}
+
+.caixa textarea {
+    min-height: 7rem;
+    resize: vertical;
+}
+
+.caixa .invalid {
+    border-color: var(--error);
+}
+
+.caixa button.boto {
+    width: 100%;
+    cursor: pointer;
+}
+
+#missatge {
+    font-size: 0.8rem;
+    min-height: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+#missatge.error { color: var(--error); }
+#missatge.exit { color: var(--exit); }
+
+.dues {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.mapa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 12rem;
+    background-color: var(--camps);
+    border-radius: 1rem;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.mapa:hover {
+    color: var(--accent);
+}
+
+.adreca {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+    .dues { grid-template-columns: 1fr; }
+}
+
+
+.text-legal {
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.text-legal h2 {
+    font-family: var(--font-titols);
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin: 1.5rem 0 0.4rem;
+    color: var(--accent);
+}
+
+.text-legal p,
+.text-legal ul {
+    font-size: 0.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.text-legal ul {
+    padding-left: 1.25rem;
+}
+
+.text-legal a {
+    color: var(--accent);
+}
+
+.text-legal .actualitzacio {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+@media (max-width: 720px) {
+    .pagina {
+        padding: 0 1rem 1.5rem;
+    }
+}
